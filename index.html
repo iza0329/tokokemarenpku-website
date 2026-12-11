@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e9ede5">
+  <meta name="description"
+    content="Kemaren — Bolu Kemojo Mama Iren. Cita rasa khas Melayu Riau dalam pengalaman berbelanja yang tenang, modern, dan mudah.">
+  <title>Kemaren — Bolu Kemojo Khas Riau</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=checkoutfinal4">
+  <script src="app.js?v=balanced1" defer></script>
+
+</head>
+
+<body>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <div class="announcement">
+    <div class="ticker-viewport">
+      <div class="ticker-track"><span>✦ Oleh-oleh khas Melayu Riau</span><a data-wa href="#">Hubungi kami ↗</a></div>
+    </div><button class="ticker-toggle" type="button" aria-label="Jeda teks berjalan" aria-pressed="false">Ⅱ</button>
+  </div>
+  <header class="site-header" id="siteHeader">
+    <nav class="nav wrap" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda" aria-label="Kemaren, beranda">
+        <img src="public/images/logo-kemaren.webp" alt="Kemaren — Rasa Tradisi, Cita Rasa Riau" class="brand-logo">
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu
+        <span>☰</span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#beranda">Beranda</a><a href="#produk">Produk</a><a href="#tentang">Tentang</a><a
+          href="#ulasan">Ulasan</a><a href="#faq">FAQ</a><a href="#kontak">Kontak</a>
+        <a class="button button-small" href="#pesan">Pesan sekarang <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+  <main id="main-content" tabindex="-1">
+    <section class="hero" id="beranda">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><i></i> DARI RIAU, DENGAN CINTA</span>
+          <h1>Manisnya tradisi.<br><em>Hangatnya pulang.</em></h1>
+          <p class="hero-description">Bolu Kemojo Mama Iren, cita rasa khas Melayu Riau yang hadir untuk setiap cerita —
+            dari meja keluarga hingga buah tangan istimewa.</p>
+          <div class="hero-actions"><a class="button" href="#pesan">Pesan sekarang <span>↗</span></a><a
+              class="text-button" href="#produk">Jelajahi koleksi <span>↓</span></a></div>
+          <div class="hero-note"><span class="note-star">✳</span><span>Tradisi yang selalu dekat.<small>PEKANBARU · RIAU
+                · INDONESIA</small></span></div>
+        </div>
+        <div class="hero-art">
+          <div class="photo-stack">
+            <div class="stack-sheet sheet-back" aria-hidden="true"></div>
+            <div class="stack-sheet sheet-mid" aria-hidden="true"></div>
+            <div class="hero-image"><img src="public/images/bolukemojo1.webp"
+                alt="Bolu Kemojo Kota Makmur dengan kemasannya"></div>
+          </div>
+          <div class="hero-caption"><span>KOLEKSI KEMAREN / 01</span><span>Rasa khas Melayu Riau</span></div>
+          <div class="hero-seal"><img src="public/images/km-sticker.webp" alt="Km — Kota Makmur"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip wrap" aria-label="Informasi singkat">
+      <div><strong>02</strong><span>Ukuran pilihan<small>Medium & Mini</small></span></div>
+      <div><strong>04</strong><span>Varian rasa<small>Pandan, durian, coklat, labu</small></span></div>
+      <div><strong>RIAU</strong><span>Warisan kuliner<small>Dari Pekanbaru</small></span></div>
+      <div><strong>↗</strong><span>Pemesanan mudah<small>Langsung via WhatsApp</small></span></div>
+    </section>
+
+    <section class="section wrap" id="produk">
+      <div class="section-top"><span class="section-index">01</span><span class="section-rule"></span><span
+          class="eyebrow">KOLEKSI KEMAREN</span></div>
+      <div class="section-heading">
+        <div><span class="eyebrow">PILIHAN FAVORITMU</span>
+          <h2>Temukan rasa<br><em>favoritmu.</em></h2>
+        </div>
+        <p>Dua ukuran, empat karakter rasa. Pilih teman terbaik untuk dinikmati sendiri atau dibagikan bersama orang
+          tersayang.</p>
+      </div>
+      <div class="catalog-filter" role="group" aria-label="Filter ukuran"><button type="button" data-filter="all"
+          aria-pressed="true">Semua</button><button type="button" data-filter="medium"
+          aria-pressed="false">Medium</button><button type="button" data-filter="mini"
+          aria-pressed="false">Mini</button></div>
+      <div class="size-intro"><span>01 / MEDIUM</span><span>Ukuran untuk dinikmati bersama</span></div>
+      <div class="product-grid" id="mediumProducts"></div>
+      <div class="size-intro mini-intro"><span>02 / MINI</span><span>Paket mini berisi 10 buah kecil</span></div>
+      <div class="product-grid" id="miniProducts"></div>
+      <p class="price-note">Harga dan ketersediaan dapat dikonfirmasi langsung kepada penjual melalui WhatsApp.</p>
+    </section>
+
+    <section class="benefits-section">
+      <div class="wrap section">
+        <div class="section-top"><span class="section-index">02</span><span class="section-rule"></span><span
+            class="eyebrow">KEISTIMEWAAN KEMAREN</span></div>
+        <div class="center-heading"><span class="eyebrow">LEBIH DARI SEKADAR BOLU</span>
+          <h2>Manisnya setiap momen.</h2>
+          <p>Hadir menemani keseharian hingga momen istimewa.</p>
+        </div>
+        <div class="benefit-grid">
+          <article><span class="benefit-icon">✳</span>
+            <h3>Cita rasa khas Riau</h3>
+            <p>Menghadirkan kekayaan kuliner Melayu melalui bolu kemojo yang akrab di hati.</p>
+          </article>
+          <article><span class="benefit-icon">⌂</span>
+            <h3>Teman setiap momen</h3>
+            <p>Cocok menemani waktu santai, bekerja, dan berkumpul bersama keluarga.</p>
+          </article>
+          <article><span class="benefit-icon">♡</span>
+            <h3>Buah tangan bermakna</h3>
+            <p>Pilihan oleh-oleh khas Riau untuk dibawa pulang dan dibagikan kepada orang terdekat.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section" id="tentang">
+      <div class="wrap story-grid">
+        <div><span class="eyebrow light-eyebrow">CERITA KEMAREN</span>
+          <h2>Rasa yang membawa<br><em>kita pulang.</em></h2>
+          <p>Kemaren menghadirkan Bolu Kemojo Mama Iren, kuliner khas Melayu Riau di Pekanbaru. Bentuk bunga yang khas
+            dan pilihan rasa tradisional hingga modern menjadikan bolu ini teman untuk berbagi cerita, berkumpul bersama
+            keluarga, atau dibawa pulang sebagai buah tangan.</p><a class="light-link" href="#produk">Kenali koleksi
+            kami ↗</a>
+        </div>
+        <figure class="story-photo"><img src="public/images/bolukemojo2.webp" alt="Bolu Kemojo pandan ukuran medium">
+          <figcaption><span>WARISAN RASA</span><strong>Kenangan yang bisa dibawa pulang.</strong></figcaption>
+        </figure>
+      </div>
+    </section>
+
+
+    <section class="scene reviews-section" id="ulasan" data-scene="Ulasan pelanggan">
+      <div class="reviews-container">
+
+        <div class="reviews-heading">
+          <span class="eyebrow">APA KATA MEREKA</span>
+
+          <h2>
+            Cerita dari pelanggan,
+            <em>rasa yang selalu dikenang.</em>
+          </h2>
+           
+        </div>
+
+        <div class="reviews-grid">
+
+          <!-- CARD 1 -->
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-source">
+                <span class="google-dot" aria-hidden="true">✦</span>
+              </span>
+              <span class="review-stars">★★★★★</span>
+            </div>
+
+            <div class="review-quote">“</div>
+
+            <blockquote>
+              Bolunya enak dan teksturnya lembut.
+              Aroma pandan juga terasa khas.
+              Cocok sekali dinikmati bersama keluarga
+              sambil minum teh.
+            </blockquote>
+
+            <div class="review-divider"></div>
+
+            <div class="review-author">
+              <div class="author-avatar">A</div>
+              <div class="author-info">
+                <strong>Amelia Putri</strong>
+                <span>Penikmat Bolu Kemojo</span>
+              </div>
+              <span class="review-location">Pekanbaru</span>
+            </div>
+          </article>
+
+          <!-- CARD 2 -->
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-source">
+                <span class="google-dot" aria-hidden="true">✦</span>
+              </span>
+              <span class="review-stars">★★★★★</span>
+            </div>
+
+            <div class="review-quote">“</div>
+
+            <blockquote>
+              Ukuran mini praktis untuk dibagikan.
+              Rasanya juga beragam, jadi semua
+              anggota keluarga bisa memilih
+              rasa favorit masing-masing.
+            </blockquote>
+
+            <div class="review-divider"></div>
+
+            <div class="review-author">
+              <div class="author-avatar">R</div>
+              <div class="author-info">
+                <strong>Rizky Ananda</strong>
+                <span>Penikmat Bolu Kemojo</span>
+              </div>
+              <span class="review-location">Pekanbaru</span>
+            </div>
+          </article>
+
+          <!-- CARD 3 -->
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-source">
+                <span class="google-dot" aria-hidden="true">✦</span>
+              </span>
+              <span class="review-stars">★★★★★</span>
+            </div>
+
+            <div class="review-quote">“</div>
+
+            <blockquote>
+              Oleh-oleh khas Riau yang menarik
+              untuk dibawa pulang. Bentuknya unik,
+              rasanya khas, dan cocok diberikan
+              kepada keluarga maupun teman.
+            </blockquote>
+
+            <div class="review-divider"></div>
+
+            <div class="review-author">
+              <div class="author-avatar">D</div>
+              <div class="author-info">
+                <strong>Dinda Maharani</strong>
+                <span>Penikmat Bolu Kemojo</span>
+              </div>
+              <span class="review-location">Pekanbaru</span>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="reviews-footer">
+          <p>
+            Sudah mencoba Bolu Kemojo Kemaren?
+            Bagikan pengalamanmu bersama kami.
+          </p>
+
+          <div class="reviews-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=Bolu+Kemojo+Kota+Makmur+Pekanbaru" target="_blank"
+              rel="noopener noreferrer" class="review-button review-button-primary">
+              Lihat Google Maps ↗
+            </a>
+
+            <a href="https://wa.me/6282172700611?text=Halo%20Kemaren%2C%20saya%20ingin%20membagikan%20pengalaman%20menikmati%20Bolu%20Kemojo."
+              target="_blank" rel="noopener noreferrer" class="review-button review-button-outline">
+              Bagikan pengalamanmu ↗
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="faq-section" id="faq">
+      <div class="wrap section faq-grid">
+        <div class="faq-intro"><span class="eyebrow">KAMI SIAP MEMBANTU</span>
+          <h2>Masih ada yang ingin kamu ketahui?</h2>
+          <p>Temukan jawaban seputar produk, ukuran, ketersediaan, dan pemesanan.</p><a class="button button-outline"
+            data-wa href="#">Tanya via WhatsApp ↗</a>
+        </div>
+        <div class="faq-list"><span class="eyebrow">ADA PERTANYAAN?</span>
+          <h2>Pertanyaan umum.</h2>
+          <details open>
+            <summary>Apa itu Bolu Kemojo?</summary>
+            <p>Kue tradisional khas Melayu Riau dengan bentuk menyerupai bunga kemboja.</p>
+          </details>
+          <details>
+            <summary>Apa saja varian rasanya?</summary>
+            <p>Tersedia rasa pandan, durian, coklat, dan labu.</p>
+          </details>
+          <details>
+            <summary>Apa saja pilihan ukurannya?</summary>
+            <p>Kemaren menyediakan pilihan ukuran medium dan mini. Ketersediaan masing-masing varian dapat dikonfirmasi
+              melalui WhatsApp.</p>
+          </details>
+          <details>
+            <summary>Bagaimana cara memesan?</summary>
+            <p>Pilih ukuran, satu atau beberapa varian rasa, serta jumlah pada formulir pemesanan. Selanjutnya,
+              lanjutkan pesanan melalui WhatsApp.</p>
+          </details>
+          <details>
+            <summary>Bagaimana dengan pengiriman?</summary>
+            <p>Silakan hubungi penjual untuk mengonfirmasi ketersediaan, harga, dan pilihan pengiriman.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="order-section" id="pesan">
+      <div class="wrap section">
+        <div class="section-top"><span class="section-index">04</span><span class="section-rule"></span><span
+            class="eyebrow">PEMESANAN</span></div>
+        <div class="order-grid">
+          <div class="order-copy"><span class="eyebrow">PESAN BOLU KEMOJO</span>
+            <h2>Atur pesananmu,<br><em>kami siapkan.</em></h2>
+            <p>Pilih ukuran dan rasa yang kamu inginkan. Mini berisi 10 buah kecil per paket. Pesananmu akan dirangkum
+              otomatis sebelum diteruskan ke WhatsApp.</p>
+            <div class="order-steps"><span><b>01</b> Pilih ukuran</span><span><b>02</b> Pilih rasa dan
+                jumlah</span><span><b>03</b> Konfirmasi pesanan via WhatsApp</span></div>
+            <div class="order-decoration"><img src="public/images/kemojobulat.webp" alt="Bolu Kemojo mini pandan"></div>
+          </div>
+          <form class="order-form" id="orderForm">
+            <span class="eyebrow">MULAI PESAN</span>
+            <h3>Pesanan kamu</h3>
+            <label for="customerName">Nama pemesan</label><input id="customerName" name="customerName"
+              autocomplete="name" placeholder="Masukkan nama kamu" maxlength="80" required>
+            <div class="form-block clean-picker">
+              <h4 class="checkout-heading"><span aria-hidden="true">1</span>Pilih produk</h4>
+              <div class="compact-picker">
+                <div><label for="pickSize">Ukuran</label><select id="pickSize">
+                    <option value="medium">Medium · Rp25.000</option>
+                    <option value="mini">Mini · Rp30.000</option>
+                  </select></div>
+                <div><label for="pickFlavor">Rasa</label><select id="pickFlavor">
+                    <option value="pandan">Pandan</option>
+                    <option value="durian">Durian</option>
+                    <option value="coklat">Coklat</option>
+                    <option value="labu">Labu</option>
+                  </select></div>
+                <div class="compact-qty"><label for="pickQty" id="qtyLabel">Jumlah bolu</label>
+                  <div class="compact-stepper"><button type="button" id="pickMinus"
+                      aria-label="Kurangi jumlah">−</button><input id="pickQty" type="number" min="1" max="99" value="1"
+                      inputmode="numeric" aria-labelledby="qtyLabel"><button type="button" id="pickPlus"
+                      aria-label="Tambah jumlah">+</button></div>
+                </div>
+                <button type="button" id="addItem" class="compact-add">＋ Tambah</button>
+              </div>
+              <p class="picker-hint" id="miniHint" hidden>Mini: 10 buah per paket.</p>
+            </div>
+            <div class="form-block compact-cart-wrap">
+              <div class="form-block-head form-block-head-inline">
+                <h4 class="checkout-heading"><span aria-hidden="true">2</span>Daftar pesanan</h4><span
+                  class="form-counter" id="cartCount">0 pilihan</span>
+              </div>
+              <div class="compact-cart">
+                <div id="orderLines"></div>
+                <div class="compact-total"><span>Estimasi total</span><strong id="estimatedTotal"
+                    aria-live="polite">Rp0</strong></div>
+              </div>
+            </div>
+            <div class="form-block form-block-submit">
+              <button class="button submit-button" type="submit">Lanjutkan ke WhatsApp <span>↗</span></button>
+              <p class="form-disclaimer">Harga dan ketersediaan dikonfirmasi melalui WhatsApp.</p>
+              <p class="form-status" id="formStatus" role="status"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="kontak">
+      <div class="section-top"><span class="section-index">05</span><span class="section-rule"></span><span
+          class="eyebrow">LOKASI & KONTAK</span></div>
+      <div class="center-heading"><span class="eyebrow">KUNJUNGI KAMI</span>
+        <h2>Lebih dekat dengan<br><em>rasa tradisi.</em></h2>
+        <p>Temukan lokasi Kemaren di Pekanbaru.</p>
+      </div>
+      <div class="location-grid">
+        <article class="location-card"><span class="location-pin">⌖</span><span class="eyebrow">CABANG 01</span>
+          <h3>Pasar Bawah</h3>
+          <p>Jl. Saleh Abbas, Pasar Bawah, Senapelan, Pekanbaru, Riau 28155.</p>
+          <div class="opening-hours"><span>Perkiraan jam buka</span><strong>07.00–17.30 WIB</strong></div><a
+            class="button button-outline"
+            href="https://www.google.com/maps/search/?api=1&query=Bolu+Kemojo+Kota+Makmur+Pasar+Bawah+Pekanbaru"
+            target="_blank" rel="noopener">Lihat lokasi ↗</a>
+        </article>
+        <article class="location-card"><span class="location-pin">⌖</span><span class="eyebrow">CABANG 02</span>
+          <h3>Simpang Tiga</h3>
+          <p>Jl. Kaharuddin Nasution, Simpang Tiga, Pekanbaru. Sebelah Durian Runtuh, sebelum gerbang bandara.</p>
+          <div class="opening-hours"><span>Perkiraan jam buka</span><strong>07.00–21.00 WIB</strong></div><a
+            class="button button-outline"
+            href="https://www.google.com/maps/search/?api=1&query=Bolu+Kemojo+Kota+Makmur+Simpang+Tiga+Jl+Kaharuddin+Nasution+Pekanbaru"
+            target="_blank" rel="noopener">Lihat lokasi ↗</a>
+        </article>
+      </div>
+      <p class="location-note">Alamat dan jam operasional cabang Simpang Tiga mengikuti informasi yang diberikan. Tautan
+        Google Maps menggunakan pencarian alamat; pastikan titik pin yang benar sebelum dipublikasikan.</p>
+      <div class="contact-banner">
+        <div><span class="eyebrow light-eyebrow">ADA YANG INGIN DITANYAKAN?</span>
+          <h3>Kami siap membantu pesananmu.</h3>
+          <p>Tanya ketersediaan, varian rasa, atau pemesanan melalui WhatsApp.</p>
+        </div><a class="button button-cream" data-wa href="#">Hubungi kami ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-main">
+      <div><a class="footer-brand" href="#beranda">Kemaren<span>.</span></a>
+        <p class="footer-tagline">Rasa Tradisi, Cita Rasa Riau.</p>
+        <p>Menghadirkan kehangatan tradisi dalam setiap gigitan.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/tokokemaren.pku?knvt=MXNmeWFvankxNzc3OQ==" target="_blank"
+            rel="noopener noreferrer" aria-label="Instagram Kemaren">
+            <i class="fa-brands fa-instagram"></i>
+            Instagram ↗
+          </a>
+
+          <a href="https://www.tiktok.com/@bolukemojomamairen?_r=1&_t=ZS-9BtNNWP3iuS" target="_blank"
+            rel="noopener noreferrer" aria-label="TikTok Kemaren">
+            <i class="fa-brands fa-tiktok"></i>
+            TikTok ↗
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Jelajahi</h4><a href="#produk">Produk</a><a href="#tentang">Tentang kami</a><a href="#ulasan">Ulasan</a><a
+          href="#faq">FAQ</a><a href="#pesan">Pemesanan</a>
+      </div>
+      <div>
+        <h4>Lokasi & kontak</h4><a data-wa href="#">0821-7270-0611</a><a
+          href="https://www.google.com/maps/search/?api=1&query=Bolu+Kemojo+Kota+Makmur+Pasar+Bawah+Pekanbaru"
+          target="_blank" rel="noopener">Pasar Bawah, Pekanbaru</a><a
+          href="https://www.google.com/maps/search/?api=1&query=Bolu+Kemojo+Kota+Makmur+Simpang+Tiga+Jl+Kaharuddin+Nasution+Pekanbaru"
+          target="_blank" rel="noopener">Simpang Tiga, Pekanbaru</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom"><span>© <span id="year"></span> Kemaren — Bolu Kemojo Mama Iren.</span><span>Made
+        with love in Riau.</span></div>
+  </footer>
+  <a class="floating-order" id="floatingOrder" hidden href="#pesan">Pesan sekarang ↗</a>
+  <a class="quick-chat" data-wa href="#" aria-label="Chat WhatsApp" title="Chat WhatsApp"><span
+      data-icon="chat"></span></a>
+  <div class="selection-toast" role="status" aria-live="polite"></div><button class="back-top" id="backTop"
+    aria-label="Kembali ke atas">↑</button>
+</body>
+
+</html>
